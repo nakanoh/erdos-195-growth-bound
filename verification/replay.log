@@ -1,0 +1,13 @@
+Comparing local copies only. No upstream checkout supplied.
+Challenge.lean matches Definitions.lean for List.IsAPOfLengthWith (bytes)
+Challenge.lean matches Definitions.lean for List.IsAPOfLength (bytes)
+Challenge.lean matches Definitions.lean for HasMonotoneAP (bytes)
+Challenge: 12 target statements with intentional placeholders
+Scanned 13 Lean files, 1161 lines. No disallowed tokens found.
+Solution passed the axiom audit for 38 public theorems.
+Lake.Check.compareAt matched 12 statements between Challenge and Solution.
+Lake.Check.checkAxioms passed for Solution with permitted axioms #[propext, Classical.choice, Quot.sound].
+leanchecker accepted Solution.
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 10760 declarations (--verified)
+con-ron accepted Solution.
