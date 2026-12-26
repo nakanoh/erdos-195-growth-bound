@@ -1,0 +1,10 @@
+Basic.lean SHA-256 0b4811b451b8d630e2a999f78fc1581c0f9d4609772d78ca2f864e18ae860fde
+195.lean SHA-256 6be8229ead53b508eaea95e381d542e81368c0cc05d0718ded2cd439c9ab8bb1
+Challenge.lean matches Basic.lean for List.IsAPOfLengthWith (bytes)
+Definitions.lean matches Basic.lean for List.IsAPOfLengthWith (bytes)
+Challenge.lean matches Basic.lean for List.IsAPOfLength (bytes)
+Definitions.lean matches Basic.lean for List.IsAPOfLength (bytes)
+Challenge.lean matches Basic.lean for HasMonotoneAP (bytes)
+Definitions.lean matches Basic.lean for HasMonotoneAP (bytes)
+Challenge: 12 target statements with intentional placeholders
+Scanned 13 Lean files, 1161 lines. No disallowed tokens found.
