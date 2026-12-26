@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos195.claim_B",
+    "Erdos195.two_thirds_finite",
+    "Erdos195.two_thirds",
+    "Erdos195.two_thirds_limsup",
+    "Erdos195.claim_B_quadratic",
+    "Erdos195.claim_C",
+    "Erdos195.claim_C_obstruction",
+    "Erdos195.claim_A",
+    "Erdos195.claim_A_limsup",
+    "Erdos195.claim_A_all_scales",
+    "Erdos195.claim_A_large_steps",
+    "Erdos195.claim_A_forces"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
