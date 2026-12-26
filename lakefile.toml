@@ -1,0 +1,46 @@
+name = "erdos195"
+version = "1.0.0"
+defaultTargets = ["Solution", "Challenge"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+git = "https://github.com/leanprover-community/mathlib4"
+
+[[lean_lib]]
+name = "Definitions"
+
+[[lean_lib]]
+name = "Bridge"
+
+[[lean_lib]]
+name = "Seed"
+
+[[lean_lib]]
+name = "Limits"
+
+[[lean_lib]]
+name = "Milestone1"
+
+[[lean_lib]]
+name = "Quadratic"
+
+[[lean_lib]]
+name = "Holes"
+
+[[lean_lib]]
+name = "Early"
+
+[[lean_lib]]
+name = "Late"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Challenge"
