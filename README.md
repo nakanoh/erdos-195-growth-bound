@@ -4,7 +4,7 @@
 
 **Hirofumi Nakano** · Lean 4.36.0 · Mathlib v4.36.0 · Apache-2.0
 
-This repository presents new partial results on [Erdős problem 195](https://www.erdosproblems.com/195).
+This repository presents partial results on [Erdős problem 195](https://www.erdosproblems.com/195).
 The central bound is $25/37$. Both the mathematical proofs and the Lean
 formalization were developed with AI assistance. The statements and proof
 outline are below. The complete proofs are in [Solution.lean](Solution.lean)
@@ -16,7 +16,7 @@ for an occurrence to count. Either sign of the difference is allowed. The indice
 need not be equally spaced. Injectivity excludes constant progressions.
 
 The results leave open whether any permutation avoids all four-term progressions.
-Compilation certifies the statements given here. It does not settle priority.
+Compilation certifies the statements given here. Their novelty relative to the prior literature is unknown.
 
 ## The statements
 
@@ -60,16 +60,6 @@ $P_b$ before counting the third values outside that central interval. The
 cardinality estimate gives $H(b)+L(b)+L(3b)\le6b$, including $L(b)=0$.
 This yields $25H(b)\le2b$ for the early pairs in the required range.
 
-If an early pair occurs in $[500M,2600M]$, successive sign pairs and a
-signed first term can be selected by excluding missing values. Otherwise
-fold the negative outer half of each prefix onto the positive side.
-The absence of early pairs makes this folding injective. There are at most
-$t/50$ empty slots in the folded interval, allowing the selection of three
-magnitudes. Two signs agree, producing the four terms. All finite thresholds,
-rounding and exclusions use exact natural or integer arithmetic.
-Finally, every fixed finite prefix lies inside a sufficiently large interval.
-Taking first exits in the violating windows proves the infinite claims.
-
 ## Lean declarations
 
 Every declaration in this table is in the namespace `Erdos195`.
@@ -81,8 +71,8 @@ The twelve names are exactly the comparison targets in `comparator.json`.
 | B | `claim_B`, `two_thirds_finite`, `two_thirds`, `two_thirds_limsup`, `claim_B_quadratic` |
 | C | `claim_C`, `claim_C_obstruction` |
 
-The source of the three AP definitions is the [Formal Conjectures AP file](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjecturesForMathlib/Combinatorics/AP/Basic.lean).
-They are the definitions used by the [problem statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/195.lean).
+The source of the three AP definitions is the [Formal Conjectures AP file](https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjecturesForMathlib/Combinatorics/AP/Basic.lean).
+They are the definitions used by the [problem statement](https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjectures/ErdosProblems/195.lean).
 The two modules define the same names. Import only one of them per Lean session.
 When integrating directly into a Formal Conjectures checkout, the three local
 copies would have to be replaced by the corresponding upstream import.
@@ -154,6 +144,6 @@ is claimed.
 
 For context, [Geneson](https://arxiv.org/abs/1803.06334) and
 [Adenwalla](https://arxiv.org/abs/2211.04451) study longer progressions.
-The [rank-growth project](https://github.com/rolottr/erdos-195-rank-growth)
+The [rank-growth project](https://github.com/rolottr/erdos-195-rank-growth/tree/493ffe8f420abd573293740d4288cd6f947e6f2f)
 uses the last position required to cover an interval. The estimates here
 use the first position outside an open interval.

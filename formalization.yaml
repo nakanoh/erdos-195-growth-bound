@@ -1,4 +1,4 @@
-version: v0.4
+version: "v0.4"
 project:
   name: Growth and counts of ordered four-term arithmetic progressions in permutations of the integers
   description: >-
@@ -23,8 +23,9 @@ sources:
     type: original-proof
     relationship: other
     note: >-
-      This repository presents new partial results on Erdős problem 195.
-      README.md states Claims A, B and C and outlines their proofs.
+      This repository presents partial results on Erdős problem 195.
+      Their novelty relative to the prior literature is unknown.
+      README.md states Claims A, B and C and gives a partial proof guide.
       AI assistance contributed to both the mathematical arguments and
       their Lean formalization. The results give a necessary growth
       condition for avoidance and sufficient conditions for finding
@@ -43,14 +44,14 @@ sources:
     relationship: background
     type: paper
 related_formalizations:
-  - id: https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/195.lean
+  - id: https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjectures/ErdosProblems/195.lean
     relationship: builds-on
     note: >-
       Uses exactly the three list and progression definitions from
       FormalConjecturesForMathlib/Combinatorics/AP/Basic.lean.
       Supplies different, conditional results for k = 4. No proof of the
       optimal value of k or of the existing upper bounds is claimed.
-  - id: https://github.com/rolottr/erdos-195-rank-growth
+  - id: https://github.com/rolottr/erdos-195-rank-growth/tree/493ffe8f420abd573293740d4288cd6f947e6f2f
     relationship: other
     note: >-
       This earlier formalization bounds the last index needed to cover
@@ -61,12 +62,9 @@ related_formalizations:
 automation:
   methods:
     - method: agent
-      tool_setup: >-
-        OpenAI Codex with GPT-6 and parallel agents helped develop the
-        first-exit and counting arguments, wrote the Lean proofs, ran
-        local builds and checked the resulting declarations. The proofs
-        use Lean 4.36.0 and Mathlib v4.36.0, including finite sets and
-        the omega tactic for exact integer arithmetic.
+      tool_setup: OpenAI Codex (GPT-6) and parallel agents jointly developed the first-exit and counting arguments, wrote the Lean proofs using Mathlib and omega, ran local builds and checked declarations.
+    - method: agent
+      tool_setup: OpenAI Codex revised the documentation and metadata, checked the upstream definitions and validated the schema and checksums.
 review:
   status: self-assessed
   notes: >-
